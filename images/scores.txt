@@ -1,0 +1,68 @@
+logistic regresion
+
+l_model.score(x_train, y_train) == 0.9809636931254494
+
+l_model.score(x_val, y_val) == 0.9641576408482753
+
+l_model.score(x_test,y_test) == 0.9675070537908437
+
+
+CLASSIFICATION REPORT
+
+              precision    recall  f1-score   support
+
+         Bad       0.91      0.97      0.94     14546
+        Good       0.99      0.97      0.98     40389
+
+    accuracy                           0.97     54935
+   macro avg       0.95      0.97      0.96     54935
+weighted avg       0.97      0.97      0.97     54935
+
+
+naive byais mnb
+
+mnb.score(x_train, y_train) == 0.9743194167599596
+
+mnb.score(x_val, y_val) == 0.9575498316191863
+
+mnb.score(x_test,y_test) == 0.9591699280968418
+
+
+
+CLASSIFICATION REPORT
+
+              precision    recall  f1-score   support
+
+         Bad       0.92      0.94      0.93     15150
+        Good       0.98      0.97      0.97     39785
+
+    accuracy                           0.96     54935
+   macro avg       0.95      0.95      0.95     54935
+weighted avg       0.96      0.96      0.96     54935
+
+
+
+RandomForestClassifier
+
+
+
+
+Decision Tree
+
+dt.score(x_train, y_train) == 0.9998953301310421
+
+dt.score(x_val, y_val) == 0.9646673341221443
+
+dt.score(x_test,y_test) == 0.9656867206698826
+
+
+CLASSIFICATION REPORT
+
+              precision    recall  f1-score   support
+
+         Bad       0.95      0.93      0.94     15742
+        Good       0.97      0.98      0.98     39193
+
+    accuracy                           0.97     54935
+   macro avg       0.96      0.96      0.96     54935
+weighted avg       0.97      0.97      0.97     54935
